@@ -17,7 +17,7 @@
 | :------------ | :-------------------------------------------------------------------------- | :-------------------------------------------------- |
 | 유헌상 (팀장) | 데이터 총괄 및 streamlit 메인페이지 구현                                    | [Git](#none)                                        |
 | 김다빈 (팀원) | 현대 faq, 웹사이트 크롤링 담당, streamlit faq페이지 구현                    | [Git](https://github.com/tree0327?tab=repositories) |
-| 김민정 (팀원) | Mysql 데이터 정제 및 streamlit 정비소 페이지 구현, 파이썬 데이터연동 모듈화 | [Git](https://github.com/skn23-kmj)                 |
+| 김민정 (팀원) | Mysql 데이터 정제 및 streamlit 정비소 페이지 구현, 파이썬 데이터연동 모듈화 | [Git](https://github.com/minjeong-kim-dev)                 |
 
 ## 📅 프로젝트 기간
 
